@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiQRScanner.PaginaSeleccionActividad"
+             Title="Seleccionar Actividad">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30" Spacing="25">
+
+            <Label 
+                Text="Folio:"
+                FontSize="14"
+                HorizontalOptions="Center"/>
+
+            <Label 
+                x:Name="etiquetaFolio"
+                FontSize="24"
+                FontAttributes="Bold"
+                HorizontalOptions="Center"
+                TextColor="Purple"/>
+
+            <Label 
+                x:Name="etiquetaDia"
+                FontSize="18"
+                FontAttributes="Bold"
+                HorizontalOptions="Center"
+                TextColor="DarkBlue"/>
+
+            <BoxView HeightRequest="2" Color="LightGray" Margin="0,10"/>
+
+            <Label 
+                Text="Selecciona la actividad:"
+                FontSize="20"
+                FontAttributes="Bold"
+                HorizontalOptions="Center"/>
+
+            <VerticalStackLayout x:Name="contenedorActividades" Spacing="15">
+            </VerticalStackLayout>
+
+            <Button 
+                Text="Cancelar"
+                Clicked="AlClickCancelar"
+                HeightRequest="50"
+                BackgroundColor="Gray"
+                TextColor="White"
+                Margin="0,20,0,0"/>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
